@@ -1,5 +1,67 @@
 <br/><br/>
 
-<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:ff2d55,50:ff6b35,100:ffb800&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving&height=275&color=gradient&section=header&reversal=true&fontAlign=49&fontAlignY=48&textBg=false&fontColor=1e1b4b&fontSize=70)" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=215&color=gradient&section=header&reversal=true&fontAlign=49&fontAlignY=32&textBg=false&fontColor=1e1b4b&fontSize=70&descAlign=56" />
+</div>
 
 </div>
+
+---
+
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=F75C7E&center=true&vcenter=true&width=500&lines=Kimberly+Meneses;Backend+Software+Engineer" alt="Typing SVG"" />
+</div>
+
+<br/>
+
+<table align="center">
+<tr>
+<td width="50%" valign="top">
+
+### 🧬 `$ cat about_Kim.yaml`
+
+```yaml
+  name: Kimberly Meneses
+  alias: Kim
+  role: Software Engineer -  Backend
+  location: 🌎 LATAM
+    
+ roles:
+  - 🛠️ Backend Software Engineer
+  - ⚙️ DevOps Infrastructure Enthusiast
+  
+superpower: >
+  Construir, automatizar y optimizar APIs
+  y sistemas sin perder la simplicidad
+  
+philosophy: |
+  Para entender un sistema no solo debes
+  leerlo... debes construirlo y romperlo.
+  ```
+
+  </td>
+  <td width="50%" valign="top">
+
+### 🔥 `$ cat what_i_do.sh`
+
+```bash
+#!/bin/bash
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━
+# 🚀 Lo que hago cada día
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+echo "🧪 Automatizarlo TODO"
+echo "⚡ Optimizar consultas SQL hasta eliminar el N+1"
+echo "🐋 Dockerizar hasta el script más pequeño"
+echo "🛠️ Construir APIs que no se caigan a las 3 AM"
+echo "🧪 Testear -> Fallar -> Refactorizar -> Repetir"
+echo "📦 Convertir ideas complejas en microservicios"
+
+# ━━━━━━━━━━━━━━━━━━━━━━━━━━
+exit 0 # siempre exitoso 😎
+```
+
+</td>
+</tr>
+</table>
+
+---
