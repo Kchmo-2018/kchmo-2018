@@ -65,22 +65,72 @@ exit 0 # siempre exitoso 😎
 </table>
 
 ---
+<div align="center">
+
 ## ⚡ Tech Arsenal
 
+</div>
+
+<div align="center">
+
+###  ⚙️Containers & CI/CD
+
+  <img src="https://skillicons.dev/icons?i=docker,githubactions,gitlab,bash&theme=dark" />
+  <br/>
+
+###  🧠Languages & Frameworks
+
+  <img  src="https://skillicons.dev/icons?i=python,java,js,html,css,vscode,&theme=dark" />
+    <br/>
+  <img  src="https://skillicons.dev/icons?i=react,flask,fastapi,django,spring,&theme=dark" />
+
+###  🗄️Databases & Messaging
+
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,notion,postman,ubuntu,sqlite,search&theme=dark" />
   </div>
 
-  <div align="center">
+---
 
-### ⚙️ Containers & CI/CD
-<img src="https://skillicons.dev/icons?i=docker,githubactions,gitlab,ubuntu,bash&theme=dark" />
-<br/>
+<div align="center">
 
-### 🧠 Languages & Frameworks
-<img src="https://skillicons.dev/icons?i=python,java,vscode,js,idea,t&theme=dark" />
-<br/>
-<img src="https://skillicons.dev/icons?i=react,flask,fastapi,django,spring,gradle&theme=dark" />
+## 📈 GitHub Analytics
 
-### 🗄️ Databases & Messaging
-<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,postman,notion,search&theme=dark" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=roxsross&bg_color=0D1117&color=FF2D55&line=FF6B35&point=FFB800&area=true&area_color=FF2D5520&hide_border=true&custom_title=🔥%20Contribution%20Graph" width="95%"/>
 
 </div>
+
+---
+
+<div align="center">
+
+## 🌐 Connect with me
+
+<br/>
+
+<a href="https://roxs.dev"><img src="https://img.shields.io/badge/🌐_Website-FF2D55?style=for-the-badge&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/roxsross/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://twitter.com/roxsross"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+<a href="https://www.instagram.com/roxsross"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://www.youtube.com/channel/UCa-FcaB75ZtqWd1YCWW6INQ"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" /></a>
+<a href="https://dev.to/roxsross"><img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white" /></a>
+<a href="https://blog.295devops.com"><img src="https://img.shields.io/badge/Blog-2962FF?style=for-the-badge&logo=hashnode&logoColor=white" /></a>
+<a href="https://ko-fi.com/roxsross"><img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=ko-fi&logoColor=white" /></a>
+
+<br/><br/>
+
+```
+  ╔═══════════════════════════════════════════════════════════╗
+  ║                                                           ║
+  ║   🔥 "Automatiza tu vida, comparte tu conocimiento,       ║
+  ║       y nunca dejes de construir."                        ║
+  ║                                                    — Roxs ║
+  ║                                                           ║
+  ╚═══════════════════════════════════════════════════════════╝
+```
+
+</div>
+
+---
