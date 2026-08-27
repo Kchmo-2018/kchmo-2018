@@ -65,3 +65,22 @@ exit 0 # siempre exitoso 😎
 </table>
 
 ---
+## ⚡ Tech Arsenal
+
+  </div>
+
+  <div align="center">
+
+### ⚙️ Containers & CI/CD
+<img src="https://skillicons.dev/icons?i=docker,githubactions,gitlab,ubuntu,bash&theme=dark" />
+<br/>
+
+### 🧠 Languages & Frameworks
+<img src="https://skillicons.dev/icons?i=python,java,vscode,js,idea,t&theme=dark" />
+<br/>
+<img src="https://skillicons.dev/icons?i=react,flask,fastapi,django,spring,gradle&theme=dark" />
+
+### 🗄️ Databases & Messaging
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,postman,notion,search&theme=dark" />
+
+</div>
